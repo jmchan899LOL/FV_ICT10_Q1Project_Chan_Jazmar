@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Now - Jinkee’s</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f7f9fb;
+      font-family: Arial, sans-serif;
+      padding-top: 70px;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #212529 !important;
+    }
+
+    .navbar-brand, .nav-link {
+      color: white !important;
+      font-weight: 500;
+    }
+
+    .nav-link.active {
+      color: #ffc107 !important;
+    }
+
+    /* Header */
+    .order-header {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      border-radius: 10px;
+      margin: 20px auto;
+      max-width: 900px;
+      box-shadow: 10px 10px grey;
+    }
+
+    .order-header h1 {
+      font-weight: bold;
+      color: #ffc107;
+    }
+
+    /* Menu Card */
+    .menu-card, .summary-card {
+      background: lightblue;
+      border-radius: 10px;
+      box-shadow: 10px 10px grey;
+      padding: 25px;
+      color: #212529;
+      margin-bottom: 20px;
+    }
+
+    .menu-card h4, .summary-card h4 {
+      font-weight: bold;
+      color: #212529;
+    }
+
+    /* Menu Items */
+    .menu-item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      background-color: #f8f9fa;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 3px 3px grey;
+    }
+
+    .menu-item img {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      margin-right: 15px;
+    }
+
+    .menu-item label {
+      flex: 1;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    .btn-custom {
+      background-color: #ffc107;
+      border: none;
+      color: #212529;
+      font-weight: bold;
+    }
+
+    .btn-custom:hover {
+      background-color: #e6b800;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #212529;
+      padding-bottom: 30px;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Jinkee’s</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html">Order Now</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <div class="order-header">
+    <h1>Food Ordering System</h1>
+    <p>Order your favorite meals from Jinkee’s!</p>
+  </div>
+
+  <!-- Order Form -->
+  <div class="container">
+    <div class="row">
+      <!-- Menu Section -->
+      <div class="col-md-6">
+        <div class="menu-card">
+          <h4>Menu</h4>
+
+          <div class="menu-item">
+            <input type="checkbox" class="form-check-input me-2" id="burger" value="85">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9Qq1rV_svdydH5u3O8r5ZmT8udMBnSuKeA&s" alt="Burger">
+            <label for="burger">Burger - ₱85</label>
+          </div>
+
+          <div class="menu-item">
+            <input type="checkbox" class="form-check-input me-2" id="eggs" value="15">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDtRko9V2BjLt3YlDdamxwSYY6_cKcU3C6ckkhN_HO24clpeokAnm15tIcArRtAi-xPqhj0a7RPFSFYoosdcXmte8fpGxA3kC1Gx_MVA" alt="Eggs">
+            <label for="eggs">Eggs - ₱15</label>
+          </div>
+
+          <div class="menu-item">
+            <input type="checkbox" class="form-check-input me-2" id="fries" value="50">
+            <img src="https://www.recipetineats.com/tachyon/2022/09/Crispy-Fries_8.jpg?resize=500%2C500" alt="Fries">
+            <label for="fries">Fries - ₱50</label>
+          </div>
+
+          <div class="menu-item">
+            <input type="checkbox" class="form-check-input me-2" id="pizza" value="180">
+            <img src="https://www.eatgood4life.com/wp-content/uploads/2015/03/garlic-spinach-pizza.jpg" alt="Pizza">
+            <label for="pizza">Pizza - ₱180</label>
+          </div>
+
+          <div class="menu-item">
+            <input type="checkbox" class="form-check-input me-2" id="pancakes" value="70">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKcG0cxYKQEQH9f6eJ9Z7xRpCp97q3g0623A&s" alt="Pancakes">
+            <label for="pancakes">Pancakes - ₱70</label>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="menu-card">
+          <h4>Customer Details</h4>
+          <form id="orderForm">
+            <div class="mb-3">
+              <label class="form-label">Customer Name</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Address</label>
+              <input type="text" class="form-control" id="address" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Contact Number</label>
+              <input type="text" class="form-control" id="contact" required>
+            </div>
+            <button type="button" class="btn btn-custom w-100" onclick="createOrder()">Create Order</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="summary-card">
+      <h4>Order Summary</h4>
+      <p id="summary">No orders yet.</p>
+    </div>
+  </div>
+
+  <footer>
+    <i class="bi bi-clock-fill"></i> Open Daily: 11:00 AM - 10:00 PM
+  </footer>
+
+  <script>
+    function createOrder() {
+      const name = document.getElementById('name').value;
+      const address = document.getElementById('address').value;
+      const contact = document.getElementById('contact').value;
+
+      const checkboxes = document.querySelectorAll('.menu-item input[type="checkbox"]');
+      let total = 0;
+      let items = [];
+
+      checkboxes.forEach(item => {
+        if (item.checked) {
+          total += parseFloat(item.value);
+          items.push(item.nextElementSibling.nextElementSibling.innerText.split(' - ')[0]);
+        }
+      });
+
+      if (items.length === 0) {
+        document.getElementById('summary').innerHTML = "Please select at least one item.";
+        return;
+      }
+
+      document.getElementById('summary').innerHTML = `
+        <strong>Order for:</strong> ${name}<br>
+        <strong>Address:</strong> ${address}<br>
+        <strong>Contact:</strong> ${contact}<br>
+        <strong>Items:</strong> ${items.join(', ')}<br>
+        <strong>Total:</strong> ₱${total.toFixed(2)}
+      `;
+    }
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
